@@ -6,8 +6,7 @@ Welcome to the LootBoxes wiki!
 Use <#hex> and <#hex:#hex> for gradients.
 
 ## Commands
-inside [] is optional.
-inside <> do you need provide.
+inside [] is optional and <> do you need provide values.
 
 | Command| Description | Permission |
 |:---:|:---:|:---:|
