@@ -21,3 +21,8 @@ Add,modify or remove items. for this loot table. You set chance, max and mini am
 Add 1 or up to 64 items (it will set max amount to that amount you add). Then click on save and your items will be saved.
 ![save_new_items](https://user-images.githubusercontent.com/16368286/176702655-e66556ae-5146-4221-be55-6f98b7595fac.png)
 
+## Edit item for a loottable.
+You can change item type, remove, add enchants,set chance,min and max amount.
+![edit_item](https://user-images.githubusercontent.com/16368286/176703571-59a31ec8-8f69-42a7-9e60-143317499bd6.png)
+
+
