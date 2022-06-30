@@ -5,8 +5,7 @@ Use command /lootbox menu , check [permissions](https://github.com/broken1arrow/
 ## Create or edit table.
 Create or edit table, do you with right-click and left-click to add,modify or remove items.
 
-![createLoottable](https://user-images.githubusercontent.com/16368286/176699840-d520f800-dd4b-4cbf-b418-91d07f1eae7e.png)
-![createLoottable_loot](https://user-images.githubusercontent.com/16368286/176700357-7c621e9d-735b-4330-be9e-f999ff78dbc9.png)
+![createLoottable](https://user-images.githubusercontent.com/16368286/176699840-d520f800-dd4b-4cbf-b418-91d07f1eae7e.png)![createLoottable_loot](https://user-images.githubusercontent.com/16368286/176700357-7c621e9d-735b-4330-be9e-f999ff78dbc9.png)
 
 ## Edit settings for table.
 Edit max amount and minimum amount of different itemstacks some shall be added.
