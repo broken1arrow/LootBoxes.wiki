@@ -1,5 +1,7 @@
 Welcome to the LootBoxes wiki!
 
+## Install
+Put this plugin in your plugins folder. It will create a default container data and 1 loot table (so you get 1 example how to set up), you can remove it if you want to. Any questions can you take on [discord](https://discord.gg/WwqBjBAgXR)
 
 ## Rbg and gradients
 
