@@ -24,3 +24,14 @@ Edit a key for example what mob drop the key and chance to mob drop it and max a
 
 ![containers_key_edit](https://user-images.githubusercontent.com/16368286/176731577-dabd40fd-edce-41f7-b027-b0c022d25abc.png)
 
+## Edit mobdrops for key
+Edit drop data for this key, you can set mobs drop this key and chance, max and min amount. You can also give players the key with commands. 
+
+![containers_key_Mobdrops](https://user-images.githubusercontent.com/16368286/176732737-39726f4e-e038-4c1c-a19a-293252d4b172.png)
+
+## Containers linked
+List of containers linked to this container data. you can left-click to teleport to the container or right-click to remove it.
+
+![containers_linked](https://user-images.githubusercontent.com/16368286/176734645-e034a271-7e12-43fe-ba1f-6f074ff37d53.png)
+
+
