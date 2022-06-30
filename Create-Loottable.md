@@ -12,3 +12,12 @@ Edit max amount and minimum amount of different itemstacks some shall be added.
 
 ![loottableSettings](https://user-images.githubusercontent.com/16368286/176700612-14f67cdc-efd0-489e-8bec-5802a542f615.png)
 
+## Items for a loottable.
+Add,modify or remove items. for this loot table. You set chance, max and mini amount of items and type of item (confirm save metadata can you turn off in settings.yml (it will then auto save metadata)).
+
+![ItemList](https://user-images.githubusercontent.com/16368286/176702240-0bcd44a3-3c34-49a7-acc9-91921bcc31d8.png)
+
+## save new items for a loottable.
+Add 1 or up to 64 items (it will set max amount to that amount you add). Then click on save and your items will be saved.
+![save_new_items](https://user-images.githubusercontent.com/16368286/176702655-e66556ae-5146-4221-be55-6f98b7595fac.png)
+
